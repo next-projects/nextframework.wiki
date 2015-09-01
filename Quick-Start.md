@@ -1,6 +1,6 @@
-In this chapter a quick start is presented. Spending only one minute, you can have a fully functional Next application. This quick start ends in a full _crud_ use case, which takes about 10 minutes to accomplish.
+In this chapter a quick start is presented. Spending only one minute, you can have a fully functional Next application.
 
-Next do not use Maven. It uses **Ant + Ivy** to build and deploy applications. You **don't have to download** any libraries. Next script takes care of it.
+Next uses **Ant + Ivy** to build and deploy applications. You **don't have to download** any libraries. Next script takes care of it.
 
 This quick start also embraces the environment configuration. 
 
