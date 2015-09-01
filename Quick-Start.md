@@ -1,6 +1,24 @@
 In this chapter a quick start is presented. Spending only one minute, you can have a fully functional Next application. This quick start ends in a full _crud_ use case, which takes about 10 minutes to accomplish.
 
+Next do not use Maven. It uses **Ant + Ivy** to build and deploy applications. You **don't have to download** any libraries. Next script takes care of it.
+
+This quick start also embraces the environment configuration. 
+
+
+### Eclipse and Tomcat Users
+
 **_We recommend using Eclipse and Tomcat for this quick start._**
+
+To let Next scripts manage the deploy process you must configure your server in eclipse as follows:
+
+* Add your server normally (on `Servers` view, right click and choose `New -> Server`)
+* Double click on the tomcat icon in the servers view (a configuration view will open) (see image)
+* At `Server Locations` choose `Use Tomcat Installation (takes control of Tomcat installation)`
+* Save the file
+
+![Configuring Tomcat in Eclipse](http://www.nextframework.org/doc/images/tomcat-config2.png)
+
+If the property is not editable, remove and add the server.
 
 ## 1 Minute - Configure Project
 
@@ -14,6 +32,8 @@ Follow these steps:
 * Refresh your project
 
 At this point the Next Framework is installed in your project.
+
+The `build-install.xml` basically unzips the Next zip file into the project.
 
 ## 2 Minutes - Configure deploy path
 
@@ -31,22 +51,21 @@ server.deploy=c:/tomcat/webapps
 
 The project will be deployed at `c:/tomcat/webapps/app-test`
 
-#### Eclipse and Tomcat Users
-
-To let Next scripts manage the deploy process you must configure your server in eclipse as follows:
-
-* Add your server normally (on `Servers` view, right click and choose `New -> Server`)
-* Double click on the tomcat icon in the servers view (a configuration view will open)
-* At `Server Locations` choose `Use Tomcat Installation (takes control of Tomcat installation)`
-* Save the file
 
 ## 3 Minutes - Deploy
 
-Drag and drop the file `build.xml` in the **Ant view**. If you can't see Ant view, select at the menu `Window -> Show View -> Ant`
+Drag `build.xml` and drop at **Ant view**. If you can't see Ant view, select at the menu `Window -> Show View -> Ant`
 
 Double click at task **Deploy Project on Server**
 
+![Ant Deploy task](http://www.nextframework.org/doc/images/ant-deploy.png)
+
 The project will be copied to the path previously configured.
 
-If a lot of tasks appears in Ant view, you can filter by clicking `Hide Internal Targets` icon. 
+If a lot of tasks appears in Ant view, you can filter by clicking `Hide Internal Targets` icon. ![Ant Deploy task](http://www.nextframework.org/doc/images/hide-internal-targets.png)
 
+Run the server, open the browser and ask for the application page `http://localhost:8080/[app-name]`
+
+You must see an welcome page.
+
+![Welcome Page](http://www.nextframework.org/doc/images/welcome-page.png)
