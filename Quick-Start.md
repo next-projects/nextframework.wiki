@@ -1,3 +1,11 @@
+
+## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
+
+A video tutorial for this chapter is available, click the link above.
+
+***
+
+
 In this chapter a quick start is presented. Spending only one minute, you can have a fully functional Next application.
 
 Next uses **Ant + Ivy** to build and deploy applications. You **don't have to download** any libraries. Next script takes care of it.
@@ -52,7 +60,7 @@ server.deploy=c:/tomcat/webapps
 The project will be deployed at `c:/tomcat/webapps/app-test`
 
 
-## 3 Minutes - Deploy
+## 3 Minutes - Deploy and Execute
 
 Drag `build.xml` and drop at **Ant view**. If you can't see Ant view, select at the menu `Window -> Show View -> Ant`
 
