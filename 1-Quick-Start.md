@@ -2,6 +2,8 @@ This chapter is divided in three parts:
 
 [1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
 
+[1.2 Hello World MVC](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#12-hello-world-mvc)
+
 
 ***
 
