@@ -147,3 +147,29 @@ Click on the `Deploy Project on Server` task, and access `http://localhost:8080/
 The request will be addressed by the controller and action created, and then dispatched to the view. You should see something similar to the following image.
 
 ![Hello World](http://www.nextframework.org/doc/images/helloworld-page.png)
+
+***
+
+# 1.3 Database Configuration
+
+The fastest way to configure a database, is to use **HSQLDB**. HSQLDB is a pure Java database. When the HSQLDB library is present in the application, Next automatically configures a datasource for it.
+
+To manage dependencies next uses **IVY**. Don't worry, you don't need to install IVY. In the installation an `ivy.xml` is copied to your project. In this file, you put a dependency for HSQLDB. Actually, this dependency is already present, but is commented. Uncomment the dependency.
+
+```xml
+<dependency org="org.hsqldb" 	name="hsqldb"	rev="2.3.3"	conf="lib"/>
+```
+
+Then, execute the ant task `Retrieve Ivy Dependencies`. The HSQLDB will be downloaded and placed in the `lib` folder of your project. Refresh the folder to see the file.
+
+Now, if you deploy the project, and execute the server, there will be a message about the HSQLDB in the log.
+
+```
+INFO HSQLDB detected, executing automatic configuration (BeanDefinitionLoader)
+```
+
+***
+
+# 1.4 CRUD
+
+Create, Read, Update, Delete. The basic operations every application must handle. 
