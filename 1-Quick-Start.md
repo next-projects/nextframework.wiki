@@ -219,18 +219,38 @@ public class Product {
 }
 ```
 
+_Important:_ Use entity annotations in getters.
+
 ## DAO
 
-Next comes with an implementation of a generic DAO. We will use this implementation. Just extends GenericDAO class from Next, and configure the generics parameter with the corresponding entity. No code is necessary, it is already implemented in the superclass.
+Next comes with an implementation of a generic DAO. Just extends **GenericDAO** class from Next, and configure the generics parameter with the corresponding entity. No code is necessary, it is already implemented in the superclass.
 
 ```java
 package org.nextapp.dao;
 
 import org.nextapp.entity.Product;
-
 import org.nextframework.persistence.GenericDAO;
 
-public class ProductDAO extends GenericDAO<Product>{
+public class ProductDAO extends GenericDAO<Product> {
+}
+```
+
+This class is automatically detected by Next, and an object of this class is registered in **Spring** factory. All GenericDAO classes are automatically registered in Spring. So, it can be used for dependency injection. Read Spring documentation for more information about beans and dependency injection.
+
+
+## Service
+
+The service acts as an intermediate between the controller and the DAO. There is also a **GenericService** implementation available, analogous to GenericDAO. Internally this GenericService uses a DAO to delegate database operations.
+
+```java
+package org.nextapp.service;
+
+import org.nextapp.entity.Product;
+import org.nextframework.service.GenericService;
+
+public class ProductService extends GenericService<Product>{
 
 }
 ```
+
+## Controller and View
