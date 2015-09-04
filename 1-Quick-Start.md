@@ -17,7 +17,7 @@ This chapter is divided in three parts:
 
 # 1.1 Configure Environment and Create Project
 
-## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
+## ![Video Tutorial](http://www.nextframework.org/doc/images/play-sm.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
 
 A video tutorial for this section is available, click the link above.
 
@@ -95,7 +95,7 @@ You must see an welcome page.
 
 # 1.2 Hello World MVC
 
-## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/kK8xw3gp9cg) 
+## ![Video Tutorial](http://www.nextframework.org/doc/images/play-sm.png)  [Video Tutorial (3 min)](https://youtu.be/kK8xw3gp9cg) 
 
 A video tutorial for this section is available, click the link above.
 
@@ -184,7 +184,7 @@ Additionally, Next will also configure **Hibernate** for this datasource. In the
 
 # 1.4 CRUD
 
-## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (6 min)](http://youtu.be/7FZZ5RIvacY) 
+## ![Video Tutorial](http://www.nextframework.org/doc/images/play-sm.png)  [Video Tutorial (6 min)](http://youtu.be/7FZZ5RIvacY) 
 
 A video tutorial for this section is available, click the link above.
 
