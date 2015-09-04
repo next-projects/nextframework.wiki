@@ -218,3 +218,19 @@ public class Product {
 	}
 }
 ```
+
+## DAO
+
+Next comes with an implementation of a generic DAO. We will use this implementation. Just extends GenericDAO class from Next, and configure the generics parameter with the corresponding entity. No code is necessary, it is already implemented in the superclass.
+
+```java
+package org.nextapp.dao;
+
+import org.nextapp.entity.Product;
+
+import org.nextframework.persistence.GenericDAO;
+
+public class ProductDAO extends GenericDAO<Product>{
+
+}
+```
