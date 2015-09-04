@@ -1,9 +1,10 @@
 This chapter is divided in three parts:
 
+1.1 https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project
 
 ***
 
-# 1.1 Configuring Environment and Create Project
+# 1.1 Configure Environment and Create Project
 
 ## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
 
