@@ -1,6 +1,7 @@
 This chapter is divided in three parts:
 
-1.1 https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project
+[1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
+
 
 ***
 
@@ -8,7 +9,7 @@ This chapter is divided in three parts:
 
 ## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
 
-A video tutorial for this chapter is available, click the link above.
+A video tutorial for this section is available, click the link above.
 
 ***
 
@@ -86,11 +87,13 @@ You must see an welcome page.
 ![Welcome Page](http://www.nextframework.org/doc/images/welcome-page.png)
 
 
-*****
+***
+
+# 1.2 Hello World MVC
 
 ## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/kK8xw3gp9cg) 
 
-A video tutorial for this chapter is available, click the link above.
+A video tutorial for this section is available, click the link above.
 
 ***
 
