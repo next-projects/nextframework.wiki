@@ -176,4 +176,45 @@ Additionally, Next will also configure **Hibernate** for this datasource. In the
 
 # 1.4 CRUD
 
-Create, Read, Update, Delete. The basic operations every application must handle. 
+Create, Read, Update, Delete. The basic operations every application must handle. Next comes with a special controller designed to handle this kind of process.
+
+To implement a CRUD use case, first, we need to create the entity that will represent the database table. Then we create a DAO to write data access, and a service middle layer that will connect the controller to the DAO. This is trivial. 
+
+## Entity
+
+Create an Hibernate entity. Configure the class with `@Entity` and the primary key with `@Id` and `@GeneratedValue`. Next, will detect this entity class and register it with Hibernate.
+
+_Bonus:_ Add `@org.nextframework.validation.annotation.Required` to the name getter. It trigger validations to this field.
+
+```
+package org.nextapp.entity;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.Id;
+
+import org.nextframework.validation.annotation.Required;
+
+@Entity
+public class Product {
+
+	private Integer id;
+	private String name;
+	
+	@Id
+	@GeneratedValue
+	public Integer getId() {
+		return id;
+	}
+	@Required
+	public String getName() {
+		return name;
+	}
+	public void setId(Integer id) {
+		this.id = id;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+}
+```
