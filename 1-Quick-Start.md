@@ -1,4 +1,9 @@
-In this chapter a quick start is presented. In 3 minutes it is possible to have a functional Next application. This chapter is divided in three parts:
+In this chapter a quick start is presented. In 3 minutes it is possible to have a functional Next application. 
+
+This is a comprehensive quick start, that demonstrates several functionalities of Next Framework. Some subjects that will be touched are: project configuration, dependency management, database configuration, hibernate, DAOs, spring and even a full crud use case. Within 30 minutes or less, it is possible to learn and implement all these features. Next has a light learning curve, and makes heavy use of Convention-Over-Configuration. Therefore, with a little work, it is possible to implement professional applications. 
+Furthermore, despite of being a quick start, the content produced here is professional. Not toy examples.
+
+This chapter is divided in three parts:
 
 [1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
 
@@ -308,4 +313,3 @@ And the **form JSP** must be `/WEB-INF/jsp/register/crud/productForm.jsp`, and i
 
 There is a group of tags to be used by crud views: `view`, `panel` and `table`. Suffixed with List or Form.
 The `t:property` tag is used both on the List and the Form pages. This tag is very flexible and can be rendered in a variety of ways. The upper tags will set configurations for the `t:property` tag to be rendered correctly.
-
