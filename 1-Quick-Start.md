@@ -154,7 +154,7 @@ The request will be addressed by the controller and action created, and then dis
 
 The fastest way to configure a database, is to use **HSQLDB**. HSQLDB is a pure Java database. When the HSQLDB library is present in the application, Next automatically configures a datasource for it.
 
-To manage dependencies next uses **IVY**. Don't worry, you don't need to install IVY. In the installation an `ivy.xml` is copied to your project. In this file, you put a dependency for HSQLDB. Actually, this dependency is already present, but is commented. Uncomment the dependency.
+To manage dependencies, Next uses **IVY**. Don't worry, you don't need to install IVY. In the installation an `ivy.xml` is copied to your project. In this file, you put a dependency for HSQLDB. Actually, this dependency is already present, but is commented. Uncomment the dependency.
 
 ```xml
 <dependency org="org.hsqldb" 	name="hsqldb"	rev="2.3.3"	conf="lib"/>
