@@ -170,6 +170,8 @@ Now, if you deploy the project, and execute the server, there will be a message 
 INFO HSQLDB detected, executing automatic configuration (BeanDefinitionLoader)
 ```
 
+Additionally, Next will also configure **Hibernate** for this datasource. In the `src/hibernate.properties` file, you can customize Hibernate (read Hibernate documentation). This file is pre-configured with automatic table generation.
+
 ***
 
 # 1.4 CRUD
