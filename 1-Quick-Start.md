@@ -30,6 +30,8 @@ To let Next scripts manage the deploy process you must configure your server in 
 
 If the property is not editable, remove and add the server.
 
+Using this configuration Tomcat will read the project deployed inside its `/webapps` folder, insteadof reading from workspace.
+
 ## 1 Minute - Configure Project
 
 Next comes in a ZIP bundle with all the required libraries. Download it from [Next Framework Site](http://www.nextframework.org/)
