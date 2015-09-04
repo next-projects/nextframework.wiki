@@ -186,7 +186,7 @@ Create an Hibernate entity. Configure the class with `@Entity` and the primary k
 
 _Bonus:_ Add `@org.nextframework.validation.annotation.Required` to the name getter. It trigger validations to this field.
 
-```
+```java
 package org.nextapp.entity;
 
 import javax.persistence.Entity;
