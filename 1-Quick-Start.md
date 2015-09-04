@@ -160,6 +160,8 @@ The request will be addressed by the controller and action created, and then dis
 
 # 1.3 Database Configuration
 
+_Note: The CRUD video tutorial bellow includes the database configuration._
+
 The fastest way to configure a database, is to use **HSQLDB**. HSQLDB is a pure Java database. When the HSQLDB library is present in the application, Next automatically configures a datasource for it.
 
 To manage dependencies, Next uses **IVY**. Don't worry, you don't need to install IVY. In the installation an `ivy.xml` is copied to your project. In this file, you put a dependency for HSQLDB. Actually, this dependency is already present, but is commented. Uncomment the dependency.
@@ -181,6 +183,13 @@ Additionally, Next will also configure **Hibernate** for this datasource. In the
 ***
 
 # 1.4 CRUD
+
+## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (6 min)](http://youtu.be/7FZZ5RIvacY) 
+
+A video tutorial for this section is available, click the link above.
+
+***
+
 
 Create, Read, Update, Delete. The basic operations every application must handle. Next comes with a special controller designed to handle this kind of process.
 
