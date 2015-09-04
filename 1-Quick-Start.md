@@ -4,7 +4,9 @@ In this chapter a quick start is presented. In 3 minutes it is possible to have 
 
 [1.2 Hello World MVC](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#12-hello-world-mvc)
 
+[1.3 Database Configuration](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#13-database-configuration)
 
+[1.4 CRUD](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#14-crud)
 ***
 
 # 1.1 Configure Environment and Create Project
