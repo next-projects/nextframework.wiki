@@ -274,7 +274,7 @@ public class ProductCrud extends CrudController<ListViewFilter, Product, Product
 
 A CrudController requires two **JSPs**, one for listings and one for the input form. These JSPs must have the name of the entity plus the suffix `List` and `Form`, respectively. Also, they must be place in a sub folder `crud` basides the `/WEB-INF/jsp/[module]`.
 
-So, the list file must be `/WEB-INF/jsp/register/crud/productList.jsp`, and its contents as follows:
+So, the **list JSP** must be `/WEB-INF/jsp/register/crud/productList.jsp`, and its contents as follows:
 
 ```jsp
 <%@ taglib prefix="n" uri="http://www.nextframework.org/tag-lib/next"%>
@@ -290,7 +290,7 @@ So, the list file must be `/WEB-INF/jsp/register/crud/productList.jsp`, and its 
 </t:listView>
 ```
 
-And the form file must be `/WEB-INF/jsp/register/crud/productForm.jsp`, and its contents as follows:
+And the **form JSP** must be `/WEB-INF/jsp/register/crud/productForm.jsp`, and its contents as follows:
 
 ```jsp
 <%@ taglib prefix="n" uri="http://www.nextframework.org/tag-lib/next"%>
