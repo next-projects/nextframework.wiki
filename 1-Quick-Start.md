@@ -253,4 +253,59 @@ public class ProductService extends GenericService<Product>{
 }
 ```
 
+Like GenericDAOs, GenericServices are also registered in Spring factory.
+
 ## Controller and View
+
+The controller implementation responsible for crud operations is the **CrudController**. Internally it uses a GenericService.
+
+```java
+package org.nextapp.controller;
+
+import org.nextapp.entity.Product;
+import org.nextframework.controller.Controller;
+import org.nextframework.controller.crud.CrudController;
+import org.nextframework.controller.crud.ListViewFilter;
+
+@Controller(path="/register/product")
+public class ProductCrud extends CrudController<ListViewFilter, Product, Product>{
+}
+```
+
+A CrudController requires two **JSPs**, one for listings and one for the input form. These JSPs must have the name of the entity plus the suffix `List` and `Form`, respectively. Also, they must be place in a sub folder `crud` basides the `/WEB-INF/jsp/[module]`.
+
+So, the list file must be `/WEB-INF/jsp/register/crud/productList.jsp`, and its contents as follows:
+
+```jsp
+<%@ taglib prefix="n" uri="http://www.nextframework.org/tag-lib/next"%>
+<%@ taglib prefix="t" uri="http://www.nextframework.org/tag-lib/template"%>
+
+<t:listView>
+	<t:listPanel>
+		<t:listTable>
+			<t:property name="id"/>
+			<t:property name="name"/>
+		</t:listTable>
+	</t:listPanel>
+</t:listView>
+```
+
+And the form file must be `/WEB-INF/jsp/register/crud/productForm.jsp`, and its contents as follows:
+
+```jsp
+<%@ taglib prefix="n" uri="http://www.nextframework.org/tag-lib/next"%>
+<%@ taglib prefix="t" uri="http://www.nextframework.org/tag-lib/template"%>
+
+<t:formView>
+	<t:formPanel>
+		<t:formTable>
+			<t:property name="id"/>
+			<t:property name="name"/>
+		</t:formTable>
+	</t:formPanel>
+</t:formView>
+```
+
+There is a group of tags to be used by crud views: `view`, `panel` and `table`. Suffixed with List or Form.
+The `t:property` tag is used both on the List and the Form pages. This tag is very flexible and can be rendered in a variety of ways. The upper tags will set configurations for the `t:property` tag to be rendered correctly.
+
