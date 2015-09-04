@@ -195,18 +195,18 @@ import javax.persistence.Id;
 
 import org.nextframework.validation.annotation.Required;
 
-@Entity
+@Entity //define this class as an hibernate entity, auto-detected by next
 public class Product {
 
 	private Integer id;
 	private String name;
 	
-	@Id
-	@GeneratedValue
+	@Id // primary key
+	@GeneratedValue // auto-generated value
 	public Integer getId() {
 		return id;
 	}
-	@Required
+	@Required //validation
 	public String getName() {
 		return name;
 	}
