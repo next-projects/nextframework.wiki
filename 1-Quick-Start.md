@@ -323,3 +323,5 @@ And the **form JSP** must be `/WEB-INF/jsp/register/crud/productForm.jsp`, and i
 
 There is a group of tags to be used by crud views: `view`, `panel` and `table`. Suffixed with List or Form.
 The `t:property` tag is used both on the List and the Form pages. This tag is very flexible and can be rendered in a variety of ways. The upper tags will set configurations for the `t:property` tag to be rendered correctly.
+
+![CRUD Listing](http://www.nextframework.org/doc/images/crud-page.png)
