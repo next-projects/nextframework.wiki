@@ -1,4 +1,4 @@
-This chapter is divided in three parts:
+In this chapter a quick start is presented. This chapter is divided in three parts:
 
 [1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
 
@@ -14,14 +14,6 @@ This chapter is divided in three parts:
 A video tutorial for this section is available, click the link above.
 
 ***
-
-
-In this chapter a quick start is presented. Spending only one minute, you can have a fully functional Next application.
-
-Next uses **Ant + Ivy** to build and deploy applications. You **don't have to download** any libraries. Next script takes care of it.
-
-This quick start also embraces the environment configuration. 
-
 
 ### Eclipse and Tomcat Users
 
