@@ -1,3 +1,9 @@
+This chapter is divided in three parts:
+
+
+***
+
+# 1.1 Configuring Environment and Create Project
 
 ## ![Video Tutorial](http://www.nextframework.org/doc/images/play.png)  [Video Tutorial (3 min)](https://youtu.be/6ckTvxbw9hc) 
 
