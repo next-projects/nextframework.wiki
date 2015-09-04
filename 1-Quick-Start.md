@@ -1,10 +1,8 @@
 In this chapter a quick start is presented. In 3 minutes it is possible to have a functional Next application. 
 
-This is a comprehensive quick start, that demonstrates several functionalities of Next Framework. Some subjects that will be touched are: project configuration, dependency management, database configuration, Hibernate, Spring, validation, DAOs and even a full _CRUD_ use case. Within 30 minutes or less, it is possible to learn and implement all these features. Next has a light learning curve, and makes heavy use of Convention-Over-Configuration. Therefore, with a little work, it is possible to implement professional applications. 
+This is a comprehensive quick start, that demonstrates several functionalities of Next Framework. Some subjects that will be touched are: project configuration, dependency management, database configuration, Hibernate, Spring, validation, DAOs and even a full _CRUD_ use case. Within 30 minutes or less, it is possible to learn and implement all these features. Next has a light learning curve, and makes heavy use of Convention-Over-Configuration. Therefore, with a little work, it is possible to implement professional applications. There are video tutorials for all functionality presented in this chapter. 
 
-Furthermore, despite of being a quick start, the contents presented here are the professional. The CRUD operations for example, handle every aspect of a CRUD use case. You only need to extend it for customization. The functionality is complete from the beginning. 
-
-This chapter is divided in three parts:
+This chapter is divided in four parts:
 
 [1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
 
