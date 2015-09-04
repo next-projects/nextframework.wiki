@@ -1,4 +1,4 @@
-In this chapter a quick start is presented. This chapter is divided in three parts:
+In this chapter a quick start is presented. In 3 minutes it is possible to have a functional Next application. This chapter is divided in three parts:
 
 [1.1 Configure Environment and Create Project](https://github.com/next-projects/nextframework/wiki/1-Quick-Start#11-configure-environment-and-create-project)
 
