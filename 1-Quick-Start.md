@@ -78,7 +78,7 @@ Note: Windows users remember, if using backslash they must be escaped (i.e. `c:\
 
 ## 3 Minutes - Deploy and Execute
 
-Drag `build.xml` and drop at **Ant view**. If you can't see Ant view, select at the menu `Window -> Show View -> Ant`
+Drag `build.xml` and drop at **Ant view**. If you can't see Ant view, select at the menu _Window > Show View > Ant_
 
 Double click at task **Deploy Project on Server**
 
