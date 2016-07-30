@@ -54,7 +54,9 @@ __JSP validation fail__: Go to the _Problems _view, to see which files did not c
 
      1. Add the following content to index.jsp `<%response.sendRedirect("next");%>`. 
      1. Do not matter if an error in index.jsp is presented, this will be fixed later.
+
 ## 2.2.2 Deploying the project
+
 1. Execute the task _Deploy Project on Server_ of `build.xml` file 
 
     In eclipse: Right click > Run as > Ant build...
