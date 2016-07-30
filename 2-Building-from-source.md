@@ -1,5 +1,7 @@
 Two step by step tutorials to build Next Framework from source code, and then to create a project using Next as source. The first tutorial will take approximately 5 minutes, and the second 20 minutes.
 
+__Eclipse IDE__: Next is configured to work out of the box with Eclipse IDE. If you are using different IDE you may need to do extra configuration.
+
 [[2.1 Compiling Next Framework from source code|2-Building-from-source#21-compiling-next-framework-from-source-code]]
 
 [[2.2 Creating a web project using Next as source code|2-Building-from-source#22-creating-a-web-project-using-next-as-source-code]]
@@ -17,8 +19,6 @@ Follow these steps to build next from source code:
 1. When the build completes, refresh your projects. They will compile now.
 
 ### Notes 
-
-__Eclipse IDE__: Next is configured to work with Eclipse IDE. If you are using different IDE you may need to configure the projects.
 
 __JSP validation fail__: Go to the _Problems _view, to see which files did not compile. Right click on the files, and choose Validate.
 
