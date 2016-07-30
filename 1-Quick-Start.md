@@ -164,7 +164,7 @@ The request will be addressed by the controller and action created, and then dis
 
 # 1.3 Database Configuration
 
-_Note: The video tutorial of the next section includes the database configuration._
+_Note: The video tutorial of the following section includes the database configuration._
 
 The fastest way to configure a database, is to use **HSQLDB**. HSQLDB is a pure Java database. When the HSQLDB library is present in the application, Next automatically configures a datasource for it.
 
