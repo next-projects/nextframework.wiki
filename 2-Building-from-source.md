@@ -1,8 +1,8 @@
 Two step by step tutorials to build Next Framework from source code, and then to create a project using Next as source. The first tutorial will take approximately 5 minutes, and the second 20 minutes.
 
-[[2.1 Compiling Next Framework from source code|#21-compiling-next-framework-from-source-code]]
+[[2.1 Compiling Next Framework from source code|2-Building-from-source#21-compiling-next-framework-from-source-code]]
 
-[[2.2 Creating a web project using Next as source code|#21-compiling-next-framework-from-source-code]]
+[[2.2 Creating a web project using Next as source code|2-Building-from-source#21-compiling-next-framework-from-source-code]]
 
 # 2.1 Compiling Next Framework from source code
 
