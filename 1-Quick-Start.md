@@ -33,7 +33,7 @@ To let Next scripts manage the deploy process you must configure your server in 
 * At `Server Locations` choose `Use Tomcat Installation (takes control of Tomcat installation)`
 * Save the file
 
-    Note: At the time of this writing, eclipse does not support Tomcat 8.5.x. So, check the versions that your eclipse support (i.e. 7.0.x, 8.0.x, 9.0.x). You can download Tomcat 8 at http://tomcat.apache.org/download-80.cgi
+    Note: At the time of this writing, eclipse does not support Tomcat 8.5.x. So, check the versions that your eclipse support (i.e. 7.0.x, 8.0.x, 9.0.x). You can download Tomcat at http://tomcat.apache.org/download-80.cgi select the zip version and extract to any directory.
 
 ![Configuring Tomcat in Eclipse](http://www.nextframework.org/doc/images/tomcat-config2.png)
 
