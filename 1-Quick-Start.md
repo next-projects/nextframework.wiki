@@ -70,8 +70,9 @@ module.name=app-test
 server.deploy=c:/tomcat/webapps
 ```
 
-The project will be deployed at `c:/tomcat/webapps/app-test`
+The project will be deployed at `c:/tomcat/webapps/app-test`. Adjust the `server.deploy` accordingly.
 
+    Note: Windows users, if using backslash they must be escaped (i,e, `c:\\tomcat\\webapps`)
 
 ## 3 Minutes - Deploy and Execute
 
