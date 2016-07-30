@@ -48,8 +48,8 @@ Next comes in a ZIP bundle with all the required libraries. Download it from [Ne
 Follow these steps:
 * Create a web project in your IDE (`Dynamic Web Project` in Eclipse)
 * Copy the Next zip file to your project
-* Extract from the zip file the `build-install.xml`
-* Run `build-install.xml` as an Ant Script.
+* Extract `build-install.xml` from the zip file into the root of your eclipse project
+* Run `build-install.xml` as an Ant Script. (_Right click > Run As > Ant Build_ in Eclipse)
 * Refresh your project
 
 At this point the Next Framework is installed in your project.
