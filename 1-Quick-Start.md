@@ -74,7 +74,7 @@ server.deploy=/path-to-tomcat-installation/webapps
 
 The project will be deployed at `/path-to-tomcat-installation/webapps/app-test`. Adjust the `server.deploy` property accordingly.
 
-    Note: Windows users remember, if using backslash they must be escaped (i.e. `c:\\tomcat\\webapps`)
+Note: Windows users remember, if using backslash they must be escaped (i.e. `c:\\tomcat\\webapps`)
 
 ## 3 Minutes - Deploy and Execute
 
