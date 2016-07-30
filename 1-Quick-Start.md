@@ -84,7 +84,7 @@ Double click at task **Deploy Project on Server**
 
 ![Ant Deploy task](http://www.nextframework.org/doc/images/ant-deploy.png)
 
-The project will be copied to the path previously configured.
+The project will be copied to the path previously configured in _build.properties_ file.
 
 If a lot of tasks appears in Ant view, you can filter by clicking `Hide Internal Targets` icon. ![Ant Deploy task](http://www.nextframework.org/doc/images/hide-internal-targets.png)
 
