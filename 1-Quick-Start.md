@@ -28,6 +28,7 @@ A video tutorial for this section is available, click the link above.
 To let Next scripts manage the deploy process you must configure your server in eclipse as follows:
 
 * Add your server normally (on `Servers` view, right click and choose `New -> Server`)
+    * Go to _Window > Show View_ if you can't see it
 * Double click on the tomcat icon in the servers view (a configuration view will open) (see image)
 * At `Server Locations` choose `Use Tomcat Installation (takes control of Tomcat installation)`
 * Save the file
