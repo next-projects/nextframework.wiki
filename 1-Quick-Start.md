@@ -58,19 +58,21 @@ The `build-install.xml` basically unzips the Next zip file into the project.
 
 ## 2 Minutes - Configure deploy path
 
-Next comes with a ANT script for several tasks. In order to use this script, you must configure the server path.
+Next comes with a ANT script for several tasks. Let's configure it.
 
-Edit **`build.properties`** file created during installation, and set **`server.deploy`** property with the path to deploy the application files (without the project name).
+Edit **`build.properties`** file created during installation.
 
-The `module.name` represents the name of the folder on the `server.deploy` path. 
+Set `server.deploy` property with the path to deploy the application files (without the project name).
+
+The `module.name` is the name of the folder on the `server.deploy` path. 
 
 Example
 ```
 module.name=app-test
-server.deploy=c:/tomcat/webapps
+server.deploy=/path-to-tomcat-installation/webapps
 ```
 
-The project will be deployed at `c:/tomcat/webapps/app-test`. Adjust the `server.deploy` accordingly.
+The project will be deployed at `/path-to-tomcat-installation/webapps/app-test`. Adjust the `server.deploy` property accordingly.
 
     Note: Windows users remember, if using backslash they must be escaped (i.e. `c:\\tomcat\\webapps`)
 
