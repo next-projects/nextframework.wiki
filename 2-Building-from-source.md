@@ -49,9 +49,10 @@ __JSP validation fail__: Go to the _Problems _view, to see which files did not c
     1. Set the path to import `[org.nextframework.build]/build-web-deploy.xml` (this can be an absolute path)
         1. If `[org.nextframework.build]` is in path `/path-to-next/git/nextframework/org.nextframework.build` then, you should configure it with `/path-to-next/git/nextframework/org.nextframework.build/build-web-deploy.xml`
 1. Create an `index.jsp` file inside the root of the web project
-     1. Add the following content to index.jsp `<%response.sendRedirect("next");%>`. 
+     1. Add the following content to `index.jsp` `<%response.sendRedirect("next");%>`. 
 
-    In eclipse: If you created a _Dynamic Web Project_ the root of the web project is the WebContent folder. Add the `index.jsp` inside this folder. Do not matter if an error in index.jsp is presented, this will be fixed later.
+    In eclipse: If you created a _Dynamic Web Project_ the root of the web project is the `WebContent` folder. Add the `index.jsp` inside this folder. If an error in index.jsp is presented, you need to add the servlet libraries to your project fix it. 
+    
 
 
 ## 2.2.2 Deploying the project
@@ -69,3 +70,5 @@ __JSP validation fail__: Go to the _Problems _view, to see which files did not c
     Note: If you can't see _Deploy Project on Server_ task, this is because the import of `build-web-deploy.xml` is not correct. Check last step of previous section. 
 1. This will deploy your project and Next files to the server
     1. If you don't see your project in the expected deploy directory, check the configuration of `server.deploy` property in `build.properties` file
+1. Run the server and ask for http://localhost:8080/next-project (or whatever is the name you configured it)
+1. A Next welcome screen is presented, and your project is configured.
