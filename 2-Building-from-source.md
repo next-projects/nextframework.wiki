@@ -48,6 +48,7 @@ __JSP validation fail__: Go to the _Problems _view, to see which files did not c
     1. To do that, find the comment inside the `build.xml` file _<!-- Configure the next-web-deploy.xml accordingly -->_
     1. Set the path to import `[org.nextframework.build]/build-web-deploy.xml` (this can be an absolute path)
         1. If `[org.nextframework.build]` is in path `/path-to-next/git/nextframework/org.nextframework.build` then, you should configure it with `/path-to-next/git/nextframework/org.nextframework.build/build-web-deploy.xml`
+    1. You will need to configure the property `webroot.dir` if the root of your web project is _not_ _WebRoot_ directory.
 1. Create an `index.jsp` file inside the root of the web project
      1. Add the following content to `index.jsp` `<%response.sendRedirect("next");%>`. 
 
