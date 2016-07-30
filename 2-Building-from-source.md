@@ -48,7 +48,7 @@ __JSP validation fail__: Go to the _Problems _view, to see which files did not c
     1. To do that, find the comment inside the `build.xml` file _<!-- Configure the next-web-deploy.xml accordingly -->_
     1. Set the path to import `[org.nextframework.build]/build-web-deploy.xml` (this can be an absolute path)
         1. If `[org.nextframework.build]` is in path `/path-to-next/git/nextframework/org.nextframework.build` then, you should configure it with `/path-to-next/git/nextframework/org.nextframework.build/build-web-deploy.xml`
-    1. Create a file in the root of the web project an `index.jsp` file
+1. Create a file in the root of the web project an `index.jsp` file
 
     In eclipse: If you created a _Dynamic Web Project_ the root of the web project is the WebContent folder. Add the `index.jsp` inside this folder.
 
