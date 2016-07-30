@@ -2,7 +2,7 @@ Two step by step tutorials to build Next Framework from source code, and then to
 
 [[2.1 Compiling Next Framework from source code|2-Building-from-source#21-compiling-next-framework-from-source-code]]
 
-[[2.2 Creating a web project using Next as source code|2-Building-from-source#21-compiling-next-framework-from-source-code]]
+[[2.2 Creating a web project using Next as source code|2-Building-from-source#22-creating-a-web-project-using-next-as-source-code]]
 
 # 2.1 Compiling Next Framework from source code
 
