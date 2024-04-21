@@ -13,10 +13,18 @@ Follow these steps to build next from source code:
 1. Clone next git repository from [https://github.com/next-projects/nextframework.git](https://github.com/next-projects/nextframework.git)
 1. Import all next projects into your IDE.
 1. They will not compile because the dependent libraries are not included.
-1. The project `[org.nextframework.build]` offer ant scripts to build Next Framework.
-1. Execute `build-dependencies.xml` (Run as ant build).
-1. This will download the dependent libraries for all modules.
-1. When the build completes, refresh your projects. They will compile now.
+    1. The project `[org.nextframework.build]` offer ant scripts to build Next Framework.
+1. Execute `[org.nextframework.build]/build-dependencies.xml` 
+    1. In Eclipse use "Run as ant build" on the file.
+    1. In IntelliJ, open the ant tab. The script "Project Dependencies Download" should be shown there. You'll need to install Ant plugin for this to work.
+1. Once the `build-dependencies.xml` is executed, the script will download the dependent libraries for all modules.
+1. Build your project
+    1. In Eclipse, refresh your projects. They will compile now.
+    1. In IntelliJ, use "Build Project".
+
+To generate a distribution file:
+
+Using the same execution strategy as above, execute the script in file `[org.nextframework.build]/build-package.xml`. In IntelliJ it shows as "Next Project Package". The task is `crate-distribution-file`.
 
 ### Notes 
 
