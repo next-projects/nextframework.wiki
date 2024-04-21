@@ -31,6 +31,9 @@ Using the same execution strategy as above, execute the script in file `[org.nex
 __JSP validation fail__: Go to the _Problems _view, to see which files did not compile. Right click on the files, and choose Validate.
 
 # 2.2 Creating a web project using Next as source code
+
+This section works for Eclipse only.
+
 ## 2.2.1 Creating the project
 1. Create a new project 
   
