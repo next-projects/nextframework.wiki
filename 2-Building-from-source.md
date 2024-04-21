@@ -18,7 +18,7 @@ Follow these steps to build next from source code:
     1. In Eclipse use "Run as ant build" on the file.
     1. In IntelliJ, open the ant tab. The script "Project Dependencies Download" should be shown there. You'll need to install Ant plugin for this to work.
 1. Once the `build-dependencies.xml` is executed, the script will download the dependent libraries for all modules.
-1. Build your project
+1. Build your project (check if your JDK is configured in the IDE)
     1. In Eclipse, refresh your projects. They will compile now.
     1. In IntelliJ, use "Build Project".
 
